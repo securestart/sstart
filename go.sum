@@ -339,6 +339,8 @@ github.com/zitadel/logging v0.7.0 h1:eugftwMM95Wgqwftsvj81isL0JK/hoScVqp/7iA2adQ
 github.com/zitadel/logging v0.7.0/go.mod h1:9A6h9feBF/3u0IhA4uffdzSDY7mBaf7RE78H5sFMINQ=
 github.com/zitadel/oidc/v3 v3.56.0 h1:oR3WEBdwY6J7y5VTwNOSBnKMrs+mfoq8F1KeBG9VhDY=
 github.com/zitadel/oidc/v3 v3.56.0/go.mod h1:cxOopd/UyQtoUb5rqbBGMr9uPPO9LdsNj8KCc0tTMLQ=
+github.com/zitadel/oidc/v3 v3.57.1 h1:uNrH42ZJRLBaHISYLgLodXrlTDSBl+ely4y11iNkm+E=
+github.com/zitadel/oidc/v3 v3.57.1/go.mod h1:cxOopd/UyQtoUb5rqbBGMr9uPPO9LdsNj8KCc0tTMLQ=
 github.com/zitadel/schema v1.3.2 h1:gfJvt7dOMfTmxzhscZ9KkapKo3Nei3B6cAxjav+lyjI=
 github.com/zitadel/schema v1.3.2/go.mod h1:IZmdfF9Wu62Zu6tJJTH3UsArevs3Y4smfJIj3L8fzxw=
 go.opentelemetry.io/auto/sdk v1.2.2 h1:ErNn7NW2t1F9CFBLb9iyPMyLRbcEd07l5m/StCe9AEE=
