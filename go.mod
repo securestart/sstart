@@ -27,7 +27,7 @@ require (
 	github.com/testcontainers/testcontainers-go/modules/vault v0.45.0
 	github.com/zalando/go-keyring v0.2.9
 	github.com/zitadel/logging v0.7.0
-	github.com/zitadel/oidc/v3 v3.56.0
+	github.com/zitadel/oidc/v3 v3.57.1
 	google.golang.org/api v0.319.0
 	google.golang.org/grpc v1.86.0
 	gopkg.in/yaml.v3 v3.0.1
